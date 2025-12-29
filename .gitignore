@@ -1,0 +1,40 @@
+# Binaries (only in root directory)
+/gotorrent
+/gotorrent-gui
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Session/export files
+cookie.txt
+*.log
+
+# Build artifacts
+dist/
+build/
+
+# Reference implementations (if cloned locally)
+qbittorrent/
+transmission/
